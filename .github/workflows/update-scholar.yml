@@ -2,8 +2,6 @@ name: Update Google Scholar publications
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "16 3 1 * *"
 
 permissions:
   contents: write
